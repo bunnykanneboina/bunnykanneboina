@@ -5,10 +5,6 @@
 
 Passionate about cybersecurity, vulnerability assessment, penetration testing, and network security. Exploring security technologies and building practical skills through hands-on learning and projects.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-00B8D9?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavani-kanneboina-/)
-[![GitHub](https://img.shields.io/badge/GitHub-00B8D9?style=flat-square&logo=github&logoColor=white)](https://github.com/bunnykanneboina)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00B8D9?style=flat-square&logo=googlechrome&logoColor=white)](https://kanneboinabhavani-portfolio.netlify.app/)
-
 </div>
 
 ---
@@ -143,16 +139,13 @@ Web-based e-commerce project focused on shopping functionality and user experien
 
 ---
 
-## 📊 GitHub Stats
+## 🔥 Current GitHub Streak
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bunnykanneboina&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D5F5&icon_color=00D5F5&text_color=C9D1D9" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bunnykanneboina&layout=compact&hide_border=true&bg_color=0D1117&title_color=00D5F5&text_color=C9D1D9" alt="Top Languages"/>
+[![GitHub Streak](https://streak-stats.demolab.com?user=bunnykanneboina&theme=dark&hide_border=true&background=0D1117&ring=00D5F5&fire=00D5F5&currStreakLabel=00D5F5)](https://github.com/bunnykanneboina)
 
 </div>
-
 ---
 
 <div align="center">
