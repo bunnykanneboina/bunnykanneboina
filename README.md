@@ -139,7 +139,7 @@ Web-based e-commerce project focused on shopping functionality and user experien
 
 ---
 
-## 🔥 Current GitHub Streak
+## 🔥GitHub Streak
 
 <div align="center">
 
