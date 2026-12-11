@@ -146,7 +146,6 @@ Web-based e-commerce project focused on shopping functionality and user experien
 [![GitHub Streak](https://streak-stats.demolab.com?user=bunnykanneboina&theme=dark&hide_border=true&background=0D1117&ring=00D5F5&fire=00D5F5&currStreakLabel=00D5F5)](https://github.com/bunnykanneboina)
 
 </div>
----
 
 <div align="center">
 
